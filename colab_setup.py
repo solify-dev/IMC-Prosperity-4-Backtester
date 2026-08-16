@@ -10,6 +10,8 @@ import os
 import urllib.request
 from pathlib import Path
 
+import utils.transport
+import utils.session
 GITHUB_RAW_BASE = (
     "https://raw.githubusercontent.com/GeyzsoN/"
     "prosperity_rust_backtester/main/datasets/tutorial"
